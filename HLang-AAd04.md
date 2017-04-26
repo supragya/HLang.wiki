@@ -1,1 +1,0 @@
-## Welcome to the pre prototype of HLang Interpreter
